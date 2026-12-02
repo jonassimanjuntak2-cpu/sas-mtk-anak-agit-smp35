@@ -1,0 +1,6 @@
+{
+  "name": "Latihan Sumatif Akhir Semester (SAS) Matematika Kelas IX — Premium Pro",
+  "description": "Platform asesmen interaktif matematika kelas IX SMP berstandar HOTS untuk materi SPLDV, Bangun Ruang, dan Transformasi Geometri lengkap dengan visualisasi presisi, pembahasan langkah demi langkah, dan narator suara Bimbingan Mr Jo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
